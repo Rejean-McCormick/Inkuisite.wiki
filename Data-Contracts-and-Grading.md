@@ -1,5 +1,9 @@
 # Contracts and grading rules
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The importer preserves supplied session_id, source_version and nonnegative revision; it does not fabricate missing provenance. A numbered batch requires complete provenance and valid counts; the payload is bounded to 80 observations and 400,000 bytes. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Inkui formats are versioned `1.0`; the software version is `0.1.0`. Neither is a Kristal Framework version. JSON Schemas support structural validation and editing; the Python validator enforces cross-field invariants, scoring sums, correct keys, digests and approvals. No schema is changed by the December architecture alignment.
 
 ## Bank and item

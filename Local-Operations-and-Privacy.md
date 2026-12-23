@@ -1,5 +1,9 @@
 # Local operations and packaging
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The local observations screen checks provenance and resets stale results during repeated imports. The draft remains evidence for human rubric review, not a score or certificate. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Requirements and installation
 
 Python 3.10+; the standard library suffices. Run `python -m inkui --help` at the root. Optional editable install: `python -m pip install -e .`; demo and UI resources are included.

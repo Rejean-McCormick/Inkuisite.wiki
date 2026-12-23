@@ -1,5 +1,11 @@
 # Inkuisite · Inkui
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** An explicit import of teacher-reviewed Orgo observations now supports draft rubric review, without automatic grading.
+>
+> **Version/scope: ** 0.1.0 (executable local workshop). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 **Design competency examinations. Assess demonstrated performance. Produce traceable results.**
 
 Inkuisite is an independent competency examination tool within the kOA Digital Ecosystem. Originally designed for Ekole, it is intended for future UCKK integration and standalone use. `inkui` is its short name and command.

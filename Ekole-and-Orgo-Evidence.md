@@ -1,5 +1,9 @@
 # Ekole, Orgo and Inkuisite — attempts and evidence
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The adapter accepts orgo.education-reviewed-evidence/1 only with automatic_grade=false and teacher_accepted items. The browser also recognizes inkui.education-observations/1 with grade=null and rubric_review_required rows. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Historical orientation: 2026-11-11. Boundary clarified: 2026-12-08.
 
 Inkui owns examination processing and attempts. Ekole owns longitudinal learning records, educational interpretation of evidence and pedagogical supervision. In a future connected kOA deployment, CertifiKation owns accepted assessment result records and formal recognition decisions; Ekole may retain authorized learning projections, not a competing certification registry. Standalone Inkui retains its local records.
